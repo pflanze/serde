@@ -593,6 +593,10 @@ mod content {
             Ok(Content::I64(v))
         }
 
+        fn serialize_i128(self, v: i128) -> Result<Content, E> {
+            Ok(Content::I128(v))
+        }
+
         fn serialize_u8(self, v: u8) -> Result<Content, E> {
             Ok(Content::U8(v))
         }
@@ -607,6 +611,10 @@ mod content {
 
         fn serialize_u64(self, v: u64) -> Result<Content, E> {
             Ok(Content::U64(v))
+        }
+
+        fn serialize_u128(self, v: u128) -> Result<Content, E> {
+            Ok(Content::U128(v))
         }
 
         fn serialize_f32(self, v: f32) -> Result<Content, E> {
