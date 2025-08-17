@@ -1066,6 +1066,10 @@ where
         Err(Self::bad_type(Unsupported::Integer))
     }
 
+    fn serialize_u128(self, _: u128) -> Result<Self::Ok, Self::Error> {
+        Err(Self::bad_type(Unsupported::Integer))
+    }
+
     fn serialize_f32(self, _: f32) -> Result<Self::Ok, Self::Error> {
         Err(Self::bad_type(Unsupported::Float))
     }
